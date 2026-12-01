@@ -6,7 +6,7 @@ export const PROFILE_DATA: ProfileData = {
     title: 'Full Stack Engineer · Backend focus',
     location: 'Coburg, Germany',
     // Relative on purpose: the app is served under a base href (/Profile-website/).
-    cv: { label: 'Download CV', href: 'docs/Harshvardhan_CV.pdf' },
+    cv: { label: 'Download CV', href: 'docs/Harshvardhan%20Akhare_CV.pdf' },
     links: [
       { label: 'harshvardhan.akhare@gmail.com', href: 'mailto:harshvardhan.akhare@gmail.com', icon: 'email' },
       { label: 'LinkedIn', href: 'https://linkedin.com/in/harshvardhan-akhare', icon: 'linkedin' },

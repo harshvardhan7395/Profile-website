@@ -23,7 +23,7 @@ describe('Hero', () => {
     expect(el.querySelector('.hero__title')?.textContent?.trim()).toBe('Full Stack Engineer · Backend focus');
   });
 
-  it('should render a Download CV link to docs/Harshvardhan_CV.pdf with the download attribute when the hero is shown', async () => {
+  it('should render a Download CV link to docs/Harshvardhan%20Akhare_CV.pdf with the download attribute when the hero is shown', async () => {
     await TestBed.configureTestingModule({ imports: [Hero] }).compileComponents();
     const fixture = TestBed.createComponent(Hero);
     await fixture.whenStable();
@@ -32,7 +32,7 @@ describe('Hero', () => {
     const link = el.querySelector('.hero__cv') as HTMLAnchorElement;
 
     expect(link.textContent).toContain('Download CV');
-    expect(link.getAttribute('href')).toBe('docs/Harshvardhan_CV.pdf');
+    expect(link.getAttribute('href')).toBe('docs/Harshvardhan%20Akhare_CV.pdf');
     expect(link.hasAttribute('download')).toBe(true);
   });
 
